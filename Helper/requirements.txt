@@ -1,0 +1,6 @@
+requests
+graphviz
+networkx
+pyvis
+pydot
+matplotlib

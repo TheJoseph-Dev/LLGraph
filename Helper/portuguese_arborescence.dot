@@ -1,0 +1,23 @@
+strict digraph {
+
+    // ===== Nodes =====
+
+    14 [label=PORTUGUESE, color="#6BFE58", fillcolor="#6BFE58", style=filled];
+    3  [label=ENGLISH,    color="#62D2FB", fillcolor="#62D2FB", style=filled];
+    6  [label=GERMAN,     color="#FFDE4C", fillcolor="#FFDE4C", style=filled];
+    15 [label=RUSSIAN,    color="#6557FD", fillcolor="#6557FD", style=filled];
+
+    8  [label=HEBREW,     color="#A98BFF", fillcolor="#A98BFF", style=filled];
+    10 [label=JAPANESE,   color="#FFA750", fillcolor="#FFA750", style=filled];
+    1  [label=CHINESE,    color="#FD5F5F", fillcolor="#FD5F5F", style=filled];
+
+    // ===== Edges =====
+
+    14 -> 3  [weight=70,  label=70,  color="#6BFE58"];
+    3  -> 6  [weight=357, label=357, color="#62D2FB"];
+    6  -> 15 [weight=541, label=541, color="#FFDE4C"];
+
+    14 -> 8  [weight=827, label=827, color="#6BFE58"];
+    8  -> 10 [weight=816, label=816, color="#A98BFF"];
+    10 -> 1  [weight=707, label=707, color="#FFA750"];
+}
